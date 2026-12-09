@@ -159,6 +159,11 @@
         align-items: center; justify-content: center; text-align: center; padding: 24px; }
       #turn-sideways .turn-icon { font-size: 64px; margin-bottom: 12px; }
       @media (orientation: portrait) and (max-width: 900px) { #turn-sideways { display: flex; } }
+      /* Every touch belongs to the game: stop the phone's browser using taps for its own double-tap zoom,
+         page scrolling, text selection, long-press pop-ups or the grey tap flash. */
+      html, body, #unity-container, #unity-canvas { touch-action: none; overscroll-behavior: none;
+        -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent; }
     </style>
 </body>
 </html>
